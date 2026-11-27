@@ -34,7 +34,7 @@ A task management application built using React, Node.js, Express.js and MongoDB
 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone git@github.com:premgupta020905/to-do-list.git
 cd Task-33
 ```
 
